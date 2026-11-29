@@ -11,7 +11,7 @@ dependencies:
     git:
       url: https://github.com/crcfrcn/citizensdk.git
       path: .
-      ref: 00fd54e4cb31d840c7c5623f393cc41160fa1afb
+      ref: e8815d929a2c897481710d1c9563db8cae6fdc5a
   cupertino_icons: 1.0.9
   dio: ^5.9.0
   flutter:

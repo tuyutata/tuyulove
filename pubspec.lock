@@ -61,8 +61,8 @@ packages:
     dependency: "direct main"
     description:
       path: "."
-      ref: "00fd54e4cb31d840c7c5623f393cc41160fa1afb"
-      resolved-ref: "00fd54e4cb31d840c7c5623f393cc41160fa1afb"
+      ref: "e8815d929a2c897481710d1c9563db8cae6fdc5a"
+      resolved-ref: "e8815d929a2c897481710d1c9563db8cae6fdc5a"
       url: "https://github.com/crcfrcn/citizensdk.git"
     source: git
     version: "2.0.0"
