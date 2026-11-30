@@ -1,4 +1,4 @@
-// 展示途遇聊天会话与消息，处理输入和发送状态。
+// 展示途遇聊天会话与消息，处理输入和发送状态。 / Display Tuyu chat conversations/messages and manage input and sending state.
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';

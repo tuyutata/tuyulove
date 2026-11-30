@@ -1,4 +1,4 @@
-// 初始化Flutter并启动途遇旅行应用。
+// 初始化Flutter并启动途遇旅行应用。 / Initialize Flutter and start the TuyuLove application.
 
 import 'package:citizen_sdk/citizen_sdk.dart';
 import 'package:flutter/widgets.dart';

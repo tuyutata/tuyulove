@@ -1,4 +1,4 @@
-// 初始化途遇旅行iOS宿主并登记Flutter引擎插件。
+// 初始化途遇旅行iOS宿主并登记Flutter引擎插件。 / Initialize the TuyuLove iOS host and register Flutter-engine plugins.
 
 import Flutter
 import UIKit

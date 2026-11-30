@@ -1,4 +1,4 @@
-// 验证登录挑战绑定途遇旅行产品，响应时间仅接受整数毫秒。
+// 验证登录挑战绑定途遇旅行产品，响应时间仅接受整数毫秒。 / Verify login challenges bind the TuyuLove product and response timestamps accept only integer milliseconds.
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tuyulove/auth/auth_api.dart';

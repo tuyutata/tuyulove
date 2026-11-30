@@ -1,4 +1,4 @@
-// 封装途遇服务的HTTPS请求、响应解码与错误处理。
+// 封装途遇服务的HTTPS请求、响应解码与错误处理。 / Encapsulate Tuyu service HTTPS requests, response decoding, and error handling.
 
 import 'package:dio/dio.dart';
 
@@ -30,7 +30,7 @@ abstract interface class AuthenticatedApiTransport {
 abstract interface class TuyuApiTransport
     implements PublicApiTransport, AuthenticatedApiTransport {}
 
-/// 唯一服务网络入口。构造时拒绝非 HTTPS 地址，且禁止自动跟随重定向。
+/// 唯一服务网络入口。构造时拒绝非 HTTPS 地址，且禁止自动跟随重定向。 / Sole service-network entry point: reject non-HTTPS addresses at construction and forbid automatic redirects.
 final class SecureApiClient implements SecureApiTransport, TuyuApiTransport {
   SecureApiClient(Uri endpoint, {Dio? dio}) : _dio = dio ?? Dio() {
     if (endpoint.scheme != 'https' ||

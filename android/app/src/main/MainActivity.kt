@@ -1,4 +1,4 @@
-// 提供途遇旅行Android端的Flutter宿主活动。
+// 提供途遇旅行Android端的Flutter宿主活动。 / Provide the Android Flutter host activity for TuyuLove.
 
 package com.tuyulove
 

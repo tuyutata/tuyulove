@@ -1,4 +1,4 @@
-// 读取途遇聊天会话和消息，并提交会话消息。
+// 读取途遇聊天会话和消息，并提交会话消息。 / Read Tuyu chat conversations/messages and submit conversation messages.
 
 import 'package:tuyulove/chat/models.dart';
 import 'package:tuyulove/network/secure_api_client.dart';

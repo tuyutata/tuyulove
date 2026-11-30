@@ -1,4 +1,4 @@
-// 调用途遇账户挑战与登录接口，解析认证挑战、证明和会话响应。
+// 调用途遇账户挑战与登录接口，解析认证挑战、证明和会话响应。 / Call Tuyu account challenge/login interfaces and parse authentication-challenge, proof, and session responses.
 
 import 'package:tuyulove/auth/auth_model.dart';
 import 'package:tuyulove/network/secure_api_client.dart';
@@ -72,7 +72,7 @@ final class TuyuAuthApi implements AuthApi {
     return value;
   }
 
-  // 当前云端合同只接收整数毫秒，不以日期字符串兼容第二套格式。
+  // 当前云端合同只接收整数毫秒，不以日期字符串兼容第二套格式。 / The current cloud contract accepts only integer milliseconds, without a second compatible date-string format.
   static DateTime _date(Map<String, Object?> json, String key) {
     final value = json[key];
     if (value is int) {

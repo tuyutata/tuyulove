@@ -1,4 +1,4 @@
-// 验证途遇旅行的中英文语言选择及平台安装名称资源。
+// 验证途遇旅行的中英文语言选择及平台安装名称资源。 / Verify TuyuLove Chinese/English selection and platform installation-name resources.
 
 import 'dart:io';
 import 'dart:convert';

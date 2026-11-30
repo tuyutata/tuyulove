@@ -1,4 +1,4 @@
-// 提供途遇爱界面的中文文案。
+// 提供途遇爱界面的中文文案。 / Provide Chinese text for the TuyuLove interface.
 
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;

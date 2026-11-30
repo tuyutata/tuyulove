@@ -1,4 +1,4 @@
-// 创建并向组件树提供途遇旅行的认证与业务状态。
+// 创建并向组件树提供途遇旅行的认证与业务状态。 / Create TuyuLove authentication and business state and provide it to the widget tree.
 
 import 'dart:async';
 

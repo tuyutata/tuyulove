@@ -1,4 +1,4 @@
-// 读取服务发现列表，通过签名与载荷匹配验证商家公开信息。
+// 读取服务发现列表，通过签名与载荷匹配验证商家公开信息。 / Read service-discovery listings and verify public merchant information by checking signatures against payloads.
 
 import 'dart:convert';
 import 'dart:typed_data';

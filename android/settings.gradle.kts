@@ -1,4 +1,4 @@
-// 读取Flutter插件清单并装配途遇旅行Android应用模块。
+// 读取Flutter插件清单并装配途遇旅行Android应用模块。 / Read the Flutter plugin manifest and assemble the TuyuLove Android application module.
 
 import groovy.json.JsonSlurper
 
@@ -24,8 +24,8 @@ pluginManagement {
     }
 }
 
-// 产品自己的Flutter插件清单来自当前Flutter根；Gradle从真实android根执行，
-// 缓存视图不再以跨根设置脚本改变Gradle根身份。
+// 产品自己的Flutter插件清单来自当前Flutter根；Gradle从真实android根执行， / The product's own Flutter plugin manifest comes from the current Flutter root; Gradle executes from the actual android root,
+// 缓存视图不再以跨根设置脚本改变Gradle根身份。 / and the cached view no longer changes Gradle-root identity through cross-root settings scripts.
 val flutterProjectRoot = System.getenv("TUYULOVE_PROJECT_ROOT")
     ?.let { java.io.File(it) }
     ?: settingsDir.parentFile

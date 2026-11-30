@@ -1,4 +1,4 @@
-// 展示旅行服务搜索和类别筛选，处理刷新及向商家询价。
+// 展示旅行服务搜索和类别筛选，处理刷新及向商家询价。 / Display travel-service search and category filters, handling refresh and merchant quote requests.
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';

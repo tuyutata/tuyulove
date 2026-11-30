@@ -1,4 +1,4 @@
-// 生成带合法前缀的随机业务标识。
+// 生成带合法前缀的随机业务标识。 / Generate random business identifiers with valid prefixes.
 
 import 'dart:math';
 

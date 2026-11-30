@@ -1,4 +1,4 @@
-// 通过安全存储保存、读取和清除途遇认证会话。
+// 通过安全存储保存、读取和清除途遇认证会话。 / Save, read, and clear Tuyu authentication sessions through secure storage.
 
 import 'dart:math';
 import 'dart:typed_data';

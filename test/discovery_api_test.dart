@@ -1,4 +1,4 @@
-// 验证发现条目的签名、外层字段与载荷一致性，拒绝篡改或缺失字段。
+// 验证发现条目的签名、外层字段与载荷一致性，拒绝篡改或缺失字段。 / Verify discovery-entry signatures and agreement between outer fields and payloads, rejecting tampering or missing fields.
 
 import 'dart:convert';
 import 'dart:typed_data';

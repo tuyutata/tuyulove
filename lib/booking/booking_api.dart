@@ -1,4 +1,4 @@
-// 直接向商家请求实时预订报价和下单结果，并验证业务证明。
+// 直接向商家请求实时预订报价和下单结果，并验证业务证明。 / Request live booking quotes and order results directly from merchants, verifying business proofs.
 
 import 'dart:convert';
 import 'dart:typed_data';

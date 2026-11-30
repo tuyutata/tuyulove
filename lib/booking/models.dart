@@ -1,4 +1,4 @@
-// 定义商家预订报价与订单的传输模型。
+// 定义商家预订报价与订单的传输模型。 / Define transport models for merchant booking quotes and orders.
 
 import 'package:tuyulove/discover/models.dart';
 

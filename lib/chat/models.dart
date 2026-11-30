@@ -1,4 +1,4 @@
-// 定义途遇聊天会话和消息的身份、正文及时间模型。
+// 定义途遇聊天会话和消息的身份、正文及时间模型。 / Define identity, body, and timestamp models for Tuyu chat conversations and messages.
 
 final class ChatConversation {
   const ChatConversation({

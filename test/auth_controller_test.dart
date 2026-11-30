@@ -1,4 +1,4 @@
-// 验证登录签名编排、忙碌状态、真实SDK签名及认证失败传播。
+// 验证登录签名编排、忙碌状态、真实SDK签名及认证失败传播。 / Verify login-signing coordination, busy state, actual SDK signing, and authentication-failure propagation.
 
 import 'dart:async';
 import 'dart:io';
@@ -44,7 +44,7 @@ final class _Api implements AuthApi {
   }
 }
 
-// 只替换App自己的签名角色，用于登录编排等待；SDK接线由下方真实Core测试验证。
+// 只替换App自己的签名角色，用于登录编排等待；SDK接线由下方真实Core测试验证。 / Replace only the App-owned signing role to test login-coordination waits; actual Core tests below verify SDK integration.
 final class _Signer implements TuyuSigner {
   Completer<Uint8List>? pending;
   String? accountId;

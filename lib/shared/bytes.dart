@@ -1,4 +1,4 @@
-// 拼接和清理业务字节，提供SCALE字符串、整数及十六进制转换。
+// 拼接和清理业务字节，提供SCALE字符串、整数及十六进制转换。 / Concatenate and clear business bytes and provide SCALE string, integer, and hexadecimal conversion.
 
 import 'dart:convert';
 import 'dart:typed_data';

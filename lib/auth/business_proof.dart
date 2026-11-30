@@ -1,4 +1,4 @@
-// 定义业务请求取得账户签名证明的接口与不可用状态。
+// 定义业务请求取得账户签名证明的接口与不可用状态。 / Define the interface and unavailable state for obtaining account-signature proofs for business requests.
 
 import 'dart:typed_data';
 

@@ -1,4 +1,4 @@
-// 验证途遇签名摘要的确定性及目标产品绑定。
+// 验证途遇签名摘要的确定性及目标产品绑定。 / Verify Tuyu signing-digest determinism and target-product binding.
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tuyulove/auth/auth_model.dart';

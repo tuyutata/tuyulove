@@ -1,4 +1,4 @@
-// 声明途遇爱本地化文案接口及Flutter语言加载。
+// 声明途遇爱本地化文案接口及Flutter语言加载。 / Declare TuyuLove localization interfaces and Flutter language loading.
 
 import 'dart:async';
 

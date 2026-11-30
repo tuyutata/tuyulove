@@ -1,4 +1,4 @@
-// 验证登录页面只以途遇号作为登录标识。
+// 验证登录页面只以途遇号作为登录标识。 / Verify login pages use only Tuyu IDs as login identifiers.
 
 import 'dart:typed_data';
 

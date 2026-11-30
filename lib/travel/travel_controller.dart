@@ -1,4 +1,4 @@
-// 维护旅行首页的发现、预订、游记和聊天业务状态。
+// 维护旅行首页的发现、预订、游记和聊天业务状态。 / Maintain travel home-page state for discovery, bookings, travel journals, and chat.
 
 import 'package:flutter/foundation.dart';
 import 'package:tuyulove/auth/auth_model.dart';

@@ -1,4 +1,4 @@
-# 为途遇爱iOS应用接入Flutter插件和CocoaPods构建设置。
+# 为途遇爱iOS应用接入Flutter插件和CocoaPods构建设置。 / Integrate Flutter plugins and CocoaPods build settings into the TuyuLove iOS application.
 
 ENV['COCOAPODS_DISABLE_STATS'] = 'true'
 

@@ -1,4 +1,4 @@
-// 定义服务类别与经过验证的发现条目模型。
+// 定义服务类别与经过验证的发现条目模型。 / Define service categories and verified discovery-entry models.
 
 enum ServiceKind {
   hotel,
@@ -12,7 +12,7 @@ enum ServiceKind {
   );
 }
 
-/// 发现字段与服务端同词根；Dart使用lowerCamelCase，原始JSON使用snake_case。
+/// 发现字段与服务端同词根；Dart使用lowerCamelCase，原始JSON使用snake_case。 / Discovery fields share the server's word roots; Dart uses lowerCamelCase and raw JSON uses snake_case.
 final class DiscoveryListing {
   const DiscoveryListing({
     required this.listingId,

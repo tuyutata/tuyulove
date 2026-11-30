@@ -1,8 +1,8 @@
-// 向独立商家HTTPS端点提交实时业务请求，隔离途遇账户会话凭据。
+// 向独立商家HTTPS端点提交实时业务请求，隔离途遇账户会话凭据。 / Submit live business requests to independent merchant HTTPS endpoints, isolating Tuyu account-session credentials.
 
 import 'package:dio/dio.dart';
 
-/// 商家实时接口独立于 TuyuServe；不向商家泄露 TuyuServe Bearer 会话。
+/// 商家实时接口独立于 TuyuServe；不向商家泄露 TuyuServe Bearer 会话。 / Merchant realtime interfaces are independent of TuyuServe; never disclose the TuyuServe Bearer session to merchants.
 abstract interface class MerchantApiTransport {
   Future<Map<String, Object?>> postSigned(
     String path,

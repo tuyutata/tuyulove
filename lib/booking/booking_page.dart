@@ -1,4 +1,4 @@
-// 展示商家预订报价、确认预订按钮和订单状态。
+// 展示商家预订报价、确认预订按钮和订单状态。 / Display merchant booking quotes, booking-confirmation controls, and order state.
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';

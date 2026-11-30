@@ -1,4 +1,4 @@
-// 验证预订报价与订单请求直接发送到商家端点。
+// 验证预订报价与订单请求直接发送到商家端点。 / Verify booking-quote and order requests go directly to merchant endpoints.
 
 import 'dart:convert';
 import 'dart:typed_data';

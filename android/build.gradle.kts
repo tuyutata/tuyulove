@@ -1,4 +1,4 @@
-// 统一途遇旅行Android插件及仓库配置，设置源码外构建目录。
+// 统一途遇旅行Android插件及仓库配置，设置源码外构建目录。 / Unify TuyuLove Android plugin and repository configuration, placing build directories outside the source tree.
 
 buildscript {
     repositories {
@@ -18,7 +18,7 @@ allprojects {
     }
 }
 
-// 构建输出由TuyuLove产品变量指定；普通开发和CI均可直接使用源码外目录。
+// 构建输出由TuyuLove产品变量指定；普通开发和CI均可直接使用源码外目录。 / The TuyuLove product variable specifies build output; ordinary development and CI can both use directories outside the source tree directly.
 val productBuildValue = System.getenv("TUYULOVE_BUILD_DIR")
     ?.takeIf { it.isNotBlank() }
     ?: "${System.getProperty("java.io.tmpdir")}/tuyulove/android"

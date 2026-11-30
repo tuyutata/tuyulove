@@ -1,4 +1,4 @@
-// 读取和发布途遇游记条目。
+// 读取和发布途遇游记条目。 / Read and publish Tuyu travel-journal entries.
 
 import 'package:tuyulove/network/secure_api_client.dart';
 import 'package:tuyulove/shared/ids.dart';

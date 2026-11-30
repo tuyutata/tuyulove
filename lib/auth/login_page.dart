@@ -1,4 +1,4 @@
-// 展示途遇号登录表单、签名等待状态及旅行主题背景。
+// 展示途遇号登录表单、签名等待状态及旅行主题背景。 / Display the Tuyu ID login form, signature-waiting state, and travel-themed background.
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';

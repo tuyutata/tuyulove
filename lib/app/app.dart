@@ -1,4 +1,4 @@
-// 配置途遇旅行应用主题、本地化和应用状态作用域。
+// 配置途遇旅行应用主题、本地化和应用状态作用域。 / Configure TuyuLove themes, localization, and application-state scope.
 
 import 'package:citizen_sdk/citizen_sdk.dart';
 import 'package:flutter/material.dart';

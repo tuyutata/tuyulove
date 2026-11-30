@@ -1,4 +1,4 @@
-// 展示游记列表并处理游记发布、刷新和错误状态。
+// 展示游记列表并处理游记发布、刷新和错误状态。 / Display travel journals and handle publication, refresh, and error states.
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';

@@ -1,4 +1,4 @@
-// 验证服务地址的HTTPS约束和游记、聊天模型的唯一身份字段。
+// 验证服务地址的HTTPS约束和游记、聊天模型的唯一身份字段。 / Verify service-address HTTPS constraints and unique identity fields in travel-journal and chat models.
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tuyulove/network/secure_api_client.dart';

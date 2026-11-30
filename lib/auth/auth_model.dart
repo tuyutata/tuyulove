@@ -1,4 +1,4 @@
-// 定义途遇登录挑战、签名证明、会话和认证状态的数据模型。
+// 定义途遇登录挑战、签名证明、会话和认证状态的数据模型。 / Define models for Tuyu login challenges, signature proofs, sessions, and authentication state.
 
 final class AuthChallenge {
   const AuthChallenge({
